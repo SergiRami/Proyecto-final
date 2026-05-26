@@ -1,0 +1,17 @@
+{
+  "LogisticRegression": {
+    "accuracy": 1.0,
+    "f1_score": 1.0,
+    "model_name": "LogisticRegression"
+  },
+  "RandomForest": {
+    "accuracy": 1.0,
+    "f1_score": 1.0,
+    "model_name": "RandomForest"
+  },
+  "selected_model": "LogisticRegression",
+  "label_mapping": {
+    "POSTGRADO": 0,
+    "PREGRADO": 1
+  }
+}

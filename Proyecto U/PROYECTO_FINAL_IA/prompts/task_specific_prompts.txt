@@ -1,0 +1,17 @@
+data_prep:
+- Cargar los CSV de `/data/raw/`.
+- Unificar y normalizar columnas de admitidos.
+- Manejar duplicados, nulos y codificar variables categóricas.
+- Guardar el dataset procesado en `/data/processed/admitidos_consolidado.csv`.
+
+eda_analysis:
+- Cargar el dataset procesado.
+- Generar análisis de distribución de programas, estrato y modalidad.
+- Crear visualizaciones que expliquen patrones socioeconómicos y geográficos.
+- Guardar un reporte PDF en `/outputs/eda_report.pdf`.
+
+predictive_model:
+- Definir un problema de clasificación para recomendar tipo de programa.
+- Entrenar RandomForest y LogisticRegression.
+- Evaluar accuracy y F1-score.
+- Guardar las métricas en `/outputs/model_metrics.json`.
